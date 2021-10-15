@@ -8,8 +8,8 @@
 %bcond_without tests
 
 Name:    pybind11
-Version: 2.6.1
-Release: 2%{?dist}
+Version: 2.7.1
+Release: 1%{?dist}
 Summary: Seamless operability between C++11 and Python
 License: BSD
 URL:     https://github.com/pybind/pybind11
@@ -127,6 +127,10 @@ PYBIND11_USE_CMAKE=true %py3_install "--install-purelib" "%{python3_sitearch}"
 
 
 %changelog
+* Fri Oct 01 2021 Charalampos Stratakis <cstratak@redhat.com> - 2.7.1-1
+- Update to 2.7.1
+- Resolves: rhbz#2000212
+
 * Mon Jan 18 2021 Tomas Orsava <torsava@redhat.com> - 2.6.1-2
 - Convert from Fedora to the python39 module in RHEL8
 - Resolves: rhbz#1877430
